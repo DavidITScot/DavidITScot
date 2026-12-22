@@ -22,8 +22,6 @@
   <img src="https://img.shields.io/badge/View_on_GitHub_→-0969da?style=for-the-badge&logo=github&logoColor=white" alt="View Active Directory Home Lab on GitHub">
 </a>
 
-<hr>
-
 <h3>☁️ Microsoft Azure Lab</h3>
 <ul>
   <li>Built a test environment in Azure to learn cloud administration</li>
