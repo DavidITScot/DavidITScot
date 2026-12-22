@@ -1,13 +1,36 @@
-<h1>Hi, my name is David 👋 </h1>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:101820,100:1F3A5F&height=190&section=header&text=IT%20SUPPORT%20PORTFOLIO&fontSize=32&fontColor=FFFFFF&fontAlignY=35&desc=Technical%20Support%20%7C%20Troubleshooting%20%7C%20IT%20Infrastructure&descSize=14&descAlignY=55" width="100%" />
+</p>
 
-<h2>My Projects</h2>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=windows,linux,powershell,azure,github" />
+</p>
+<h1>Hi, I'm David 👋 </h1>
+<p>I'm an IT Support professional Voulnteer with a strong focus on customer service, technical troubleshooting and delivering effective solutions to users.</p>
 
-<h2>My Certifications</h2>
-<li>CompTIA A+</li>
-<li>CompTIA Network+</li>
-<li>CompTIA Security+</li>
-<li>ITIL Version 5 Foundation</li>
-<li>Microsoft Certified: Azure Fundamentals (AZ-900)</li>
+<p>I enjoy helping people overcome technical challenges, explaining technical concepts in an accessible way and continuously developing my knowledge across IT infrastructure, networking and cybersecurity.</p>
+
+<h2>My Projects 🛠️</h2>
+
+
+
+
+<h2>My Certifications 🎓</h2>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/CompTIA-A%2B-red?style=for-the-badge&logo=comptia&logoColor=white" />
+  &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/CompTIA-Network%2B-blue?style=for-the-badge&logo=comptia&logoColor=white" />
+  &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/CompTIA-Security%2B-orange?style=for-the-badge&logo=comptia&logoColor=white" />
+  &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/ITIL-5_Foundation-purple?style=for-the-badge" />
+  &nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Microsoft-AZ--900-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
+</p>
+
+
+
 
 
 
