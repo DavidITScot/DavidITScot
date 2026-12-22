@@ -12,25 +12,29 @@
 
 <h2>My Projects 🛠️</h2>
 
-<a href="https://github.com/DavidITScot/active-directory-lab">
-  <img src="https://img.shields.io/badge/Active_Directory_Home_Lab-2d333b?style=for-the-badge" alt="Active Directory Home Lab">
-</a>
+<h2>My Projects 🛠️</h2>
+
+<h3>🖥️ Active Directory Home Lab</h3>
 <ul>
   <li>Set up a Windows Server domain to practise managing users and groups</li>
   <li>Practised password resets, account unlocks and Group Policy</li>
 </ul>
 <p><code>Windows Server</code> <code>Active Directory</code></p>
+<a href="https://github.com/DavidITScot/active-directory-lab">
+  <img src="https://img.shields.io/badge/View_on_GitHub_→-0969da?style=for-the-badge&logo=github&logoColor=white" alt="View Active Directory Home Lab on GitHub">
+</a>
 
 <hr>
 
-<a href="https://github.com/DavidITScot/microsoft-azure-lab">
-  <img src="https://img.shields.io/badge/Microsoft_Azure_Lab-2d333b?style=for-the-badge" alt="Microsoft Azure Lab">
-</a>
+<h3>☁️ Microsoft Azure Lab</h3>
 <ul>
   <li>Built a test environment in Azure to learn cloud administration</li>
   <li>Managed users, virtual machines and access permissions</li>
 </ul>
 <p><code>Microsoft Azure</code> <code>Entra ID</code></p>
+<a href="https://github.com/DavidITScot/microsoft-azure-lab">
+  <img src="https://img.shields.io/badge/View_on_GitHub_→-0969da?style=for-the-badge&logo=github&logoColor=white" alt="View Microsoft Azure Lab on GitHub">
+</a>
 
 <h2>My Certifications 🎓</h2>
 
