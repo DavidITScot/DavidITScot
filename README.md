@@ -11,14 +11,22 @@
 <p>I enjoy helping people overcome technical challenges, explaining technical concepts in an accessible way and continuously developing my knowledge across IT infrastructure, networking and cybersecurity.</p>
 
 <h2>My Projects 🛠️</h2>
-<a href="https://github.com/DavidITScot/active-directory-lab"> 
-  <li>Active Directory Home Lab 🖥️</li>
-</a>
-<a href="https://github.com/DavidITScot/microsoft-azure-lab"> 
-  <li>Microsoft Azure Lab ☁️</li>
-</a>
 
+<h3>🖥️ <a href="https://github.com/DavidITScot/active-directory-lab">Active Directory Home Lab</a></h3>
+<ul>
+  <li>Set up a Windows Server domain to practise managing users and groups</li>
+  <li>Practised password resets, account unlocks and Group Policy</li>
+</ul>
+<p><code>Windows Server</code> <code>Active Directory</code></p>
 
+<hr>
+
+<h3>☁️ <a href="https://github.com/DavidITScot/microsoft-azure-lab">Microsoft Azure Lab</a></h3>
+<ul>
+  <li>Built a test environment in Azure to learn cloud administration</li>
+  <li>Managed users, virtual machines and access permissions</li>
+</ul>
+<p><code>Microsoft Azure</code> <code>Entra ID</code></p>
 
 <h2>My Certifications 🎓</h2>
 
