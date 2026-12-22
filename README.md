@@ -23,6 +23,7 @@
 </a>
 
 <hr>
+---
 
 <h3>☁️ Microsoft Azure Lab</h3>
 <ul>
