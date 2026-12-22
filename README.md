@@ -12,7 +12,9 @@
 
 <h2>My Projects 🛠️</h2>
 
-<h3>🖥️ <a href="https://github.com/DavidITScot/active-directory-lab">Active Directory Home Lab</a></h3>
+<a href="https://github.com/DavidITScot/active-directory-lab">
+  <img src="https://img.shields.io/badge/Active_Directory_Home_Lab-2d333b?style=for-the-badge" alt="Active Directory Home Lab">
+</a>
 <ul>
   <li>Set up a Windows Server domain to practise managing users and groups</li>
   <li>Practised password resets, account unlocks and Group Policy</li>
@@ -21,7 +23,9 @@
 
 <hr>
 
-<h3>☁️ <a href="https://github.com/DavidITScot/microsoft-azure-lab">Microsoft Azure Lab</a></h3>
+<a href="https://github.com/DavidITScot/microsoft-azure-lab">
+  <img src="https://img.shields.io/badge/Microsoft_Azure_Lab-2d333b?style=for-the-badge" alt="Microsoft Azure Lab">
+</a>
 <ul>
   <li>Built a test environment in Azure to learn cloud administration</li>
   <li>Managed users, virtual machines and access permissions</li>
