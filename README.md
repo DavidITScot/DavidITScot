@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:101820,100:1F3A5F&height=190&section=header&text=IT%20GITHUB%20PORTFOLIO&fontSize=32&fontColor=FFFFFF&fontAlignY=35&desc=Technical%20Support%20%7C%20Troubleshooting%20%7C%20IT%20Infrastructure&descSize=14&descAlignY=55" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:101820,100:1F3A5F&height=190&section=header&text=IT%20GITHUB%20PORTFOLIO&fontSize=32&fontColor=FFFFFF&fontAlignY=35&desc=Technical%20Support%20%7C%20Troubleshooting%20%7C%20IT%20Infrastructure&descSize=14&descAlignY=55" width="50%" />
 </p>
 
 <p align="center">
