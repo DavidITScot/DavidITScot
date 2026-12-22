@@ -5,7 +5,7 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=windows,linux,powershell,azure,github" />
 </p>
-<h1>Hi, I'm David 👋 </h1>
+<h1> David Lynch👋 </h1>
 <p>I'm an IT Support professional Voulnteer with a strong focus on customer service, technical troubleshooting and delivering effective solutions to users.</p>
 
 <p>I enjoy helping people overcome technical challenges, explaining technical concepts in an accessible way and continuously developing my knowledge across IT infrastructure, networking and cybersecurity.</p>
