@@ -11,6 +11,9 @@
 <p>I enjoy helping people overcome technical challenges, explaining technical concepts in an accessible way and continuously developing my knowledge across IT infrastructure, networking and cybersecurity.</p>
 
 <h2>My Projects 🛠️</h2>
+<a href="https://github.com/DavidITScot/active-directory-lab"> 
+  <li>Active Directory Home Lab 🖥️</li>
+</a>
 
 
 
