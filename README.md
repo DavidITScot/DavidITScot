@@ -6,7 +6,6 @@
   <img src="https://skillicons.dev/icons?i=windows,linux,powershell,azure,github" />
 </p>
 <h1> David Lynch👋 </h1>
-<code>IT Support Technician Volunteer</code>
 <p>I'm an IT Support Technician Voulnteer with a strong focus on customer service, technical troubleshooting and delivering effective solutions to users.</p>
 
 <p>I enjoy helping people overcome technical challenges, explaining technical concepts in an accessible way and continuously developing my knowledge across IT infrastructure, networking and cybersecurity.</p>
