@@ -46,9 +46,9 @@
 <h2>My Certifications 🎓</h2>
 
 <p align="center">
-  <img src="badge-aplus.svg" alt="CompTIA A+" height="40" />
-  <img src="badge-network.svg" alt="CompTIA Network+" height="40" />
-  <img src="badge-security.svg" alt="CompTIA Security+" height="40" />
-  <img src="badge-itil.svg" alt="ITIL 5 Foundation" height="40" />
-  <img src="badge-az900.svg" alt="Microsoft AZ-900" height="40" />
+  <img src="assests/badge-aplus.svg" alt="CompTIA A+" height="40" />
+  <img src="assests/badge-network.svg" alt="CompTIA Network+" height="40" />
+  <img src="assests/badge-security.svg" alt="CompTIA Security+" height="40" />
+  <img src="assests/badge-itil.svg" alt="ITIL 5 Foundation" height="40" />
+  <img src="assests/badge-az900.svg" alt="Microsoft AZ-900" height="40" />
 </p>
