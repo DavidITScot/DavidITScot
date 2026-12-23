@@ -7,7 +7,6 @@
 </p>
 <h1> David Lynch👋 </h1>
 <p>
-  <code>IT Support</code>
   <code>Technical Troubleshooting</code>
   <code>Active Directory</code>
   <code>Networking</code>
