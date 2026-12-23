@@ -46,13 +46,9 @@
 <h2>My Certifications 🎓</h2>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/CompTIA-A%2B-red?style=for-the-badge&logo=comptia&logoColor=white" />
-  &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/CompTIA-Network%2B-blue?style=for-the-badge&logo=comptia&logoColor=white" />
-  &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/CompTIA-Security%2B-orange?style=for-the-badge&logo=comptia&logoColor=white" />
-  &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/ITIL-5_Foundation-purple?style=for-the-badge" />
-  &nbsp;&nbsp;
-  <img src="https://img.shields.io/badge/Microsoft-AZ--900-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" />
+  <img src="badge-aplus.svg" alt="CompTIA A+" height="40" />
+  <img src="badge-network.svg" alt="CompTIA Network+" height="40" />
+  <img src="badge-security.svg" alt="CompTIA Security+" height="40" />
+  <img src="badge-itil.svg" alt="ITIL 5 Foundation" height="40" />
+  <img src="badge-az900.svg" alt="Microsoft AZ-900" height="40" />
 </p>
