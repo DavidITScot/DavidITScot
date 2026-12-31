@@ -20,7 +20,7 @@
 
 <h2>My Projects 🛠️</h2>
 
-<h3>🖥️ Active Directory Home Lab</h3>
+<h3>🖥️ IT Support & Active Directory Home Lab</h3>
 <ul>
   <li>Set up a Windows Server domain to practise managing users and groups</li>
   <li>Practised password resets, account unlocks and Group Policy</li>
